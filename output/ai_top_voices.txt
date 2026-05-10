@@ -1,0 +1,64 @@
+Top AI Voices — RSS Feed List
+========================================
+Generated: 2026-05-10 19:19
+
+ 1. Ethan Mollick
+    Wharton professor — practical AI in work and education (Substack)
+    Feed: https://www.oneusefulthing.org/feed
+
+ 2. Latent Space (swyx & Alessio)
+    AI engineer podcast and newsletter — trends and deep dives (Substack)
+    Feed: https://www.latent.space/feed
+
+ 3. Sebastian Raschka
+    ML researcher — practical deep learning and LLM tutorials (Substack)
+    Feed: https://magazine.sebastianraschka.com/feed
+
+ 4. Gary Marcus
+    NYU professor — AI criticism and neurosymbolic approaches (Substack)
+    Feed: https://garymarcus.substack.com/feed
+
+ 5. The Batch — Andrew Ng
+    Weekly AI news digest from deeplearning.ai
+    Feed: https://www.deeplearning.ai/the-batch/feed/
+
+ 6. Simon Willison
+    Developer and tool builder — hands-on LLM exploration and TILs
+    Feed: https://simonwillison.net/atom/everything/
+
+ 7. Import AI — Jack Clark
+    Weekly AI research digest from former OpenAI policy head
+    Feed: https://jack-clark.net/feed/
+
+ 8. The Gradient
+    Long-form AI research commentary and interviews
+    Feed: https://thegradient.pub/rss/
+
+ 9. HuggingFace Blog
+    Open-source ML tools, model releases, and research from HuggingFace
+    Feed: https://huggingface.co/blog/feed.xml
+
+10. Google DeepMind Blog
+    Research updates and announcements from Google DeepMind
+    Feed: https://deepmind.google/blog/rss.xml
+
+11. MIT Technology Review — AI
+    Mainstream AI coverage, policy, and societal impact
+    Feed: https://www.technologyreview.com/topic/artificial-intelligence/feed/
+
+12. Ben's Bites
+    Daily AI news digest — products, research, and industry moves
+    Feed: https://bensbites.beehiiv.com/feed
+
+13. Last Week in AI
+    Curated weekly AI news and paper summaries (Substack)
+    Feed: https://lastweekinai.substack.com/feed
+
+14. Ahead of AI — Sebastian Raschka
+    In-depth ML research paper reviews and tutorials
+    Feed: https://magazine.sebastianraschka.com/feed
+
+15. Interconnects — Nathan Lambert
+    RLHF, alignment, and LLM research commentary (Substack)
+    Feed: https://www.interconnects.ai/feed
+

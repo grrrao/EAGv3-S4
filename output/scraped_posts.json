@@ -1,0 +1,142 @@
+[
+  {
+    "handle": "swyx",
+    "name": "Latent Space (swyx & Alessio)",
+    "text": "[AINews] Anthropic growing 10x/year while everyone else is laying off >10% of their workforce\nA quiet day lets us reflect on an interesting dichotomy in the economy.",
+    "date": "Sat, 09 May 2026 01:08:28 GMT",
+    "url": "https://www.latent.space/p/ainews-anthropic-growing-10xyear",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "swyx",
+    "name": "Latent Space (swyx & Alessio)",
+    "text": "[AINews] GPT-Realtime-2, -Translate, and -Whisper: new SOTA realtime voice APIs\nOpenAI continues deploying GPT-5 everywhere",
+    "date": "Fri, 08 May 2026 07:11:24 GMT",
+    "url": "https://www.latent.space/p/ainews-gpt-realtime-2-translate-and",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "GaryMarcus",
+    "name": "Gary Marcus",
+    "text": "Agents and ROI\nRemember that MIT study that showed that the ROI for generative AI wasn&#8217;t really there for most businesses?",
+    "date": "Fri, 08 May 2026 14:58:32 GMT",
+    "url": "https://garymarcus.substack.com/p/agents-and-roi",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "GaryMarcus",
+    "name": "Gary Marcus",
+    "text": "Breaking news: \u201cthey hadn\u2019t figured out how OpenAI would pay for it\u201d\nSign of things to come?",
+    "date": "Thu, 07 May 2026 21:42:21 GMT",
+    "url": "https://garymarcus.substack.com/p/breaking-news-they-hadnt-figured",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "text": "Quoting Luke Curley\nWebRTC is designed to degrade and drop my prompt during poor network conditions. wtf my dude WebRTC aggressively drops audio packets to keep latency low. If you\u2019ve ever heard distorted audio on a conference call, that\u2019s WebRTC baybee. The idea is that conference calls depend on rapid back-and-forth, so pausing to wait for audio is unacceptable. \u2026but as a user, I would much rather wait an extra 200",
+    "date": "2026-05-09T01:03:58+00:00",
+    "url": "https://simonwillison.net/2026/May/9/luke-curley/#atom-everything",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "text": "Using Claude Code: The Unreasonable Effectiveness of HTML\nUsing Claude Code: The Unreasonable Effectiveness of HTML Thought-provoking piece by Thariq Shihipar (on the Claude Code team at Anthropic) advocating for HTML over Markdown as an output format to request from Claude. The article is crammed with interesting examples (collected on this site ) and prompt suggestions like this one: Help me review this PR by creating an HTML artifact that describes it",
+    "date": "2026-05-08T21:00:11+00:00",
+    "url": "https://simonwillison.net/2026/May/8/unreasonable-effectiveness-of-html/#atom-everything",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "text": "llm-gemini 0.31\nRelease: llm-gemini 0.31 gemini-3.1-flash-lite is no longer a preview . Here's my write-up of the Gemini 3.1 Flash-Lite Preview model back in March. I don't believe this new non-preview model has changed since then. Tags: llm-release , gemini , llm , google , generative-ai , ai , llms",
+    "date": "2026-05-07T19:57:06+00:00",
+    "url": "https://simonwillison.net/2026/May/7/llm-gemini/#atom-everything",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "text": "Big Words\nTool: Big Words I'm using my vibe coded macOS presentations tool to put together a talk, and I wanted to add a slide with some text on it. The tool only accepts URLs, so I put together a quick page that accepts query string arguments and turns them into a simple slide. Here's an example: https://tools.simonwillison.net/big-words?text=simonwillison.net&amp;gradient=1&amp;size=9.5 Double click or do",
+    "date": "2026-05-07T18:47:09+00:00",
+    "url": "https://simonwillison.net/2026/May/7/big-words/#atom-everything",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "text": "Behind the Scenes Hardening Firefox with Claude Mythos Preview\nBehind the Scenes Hardening Firefox with Claude Mythos Preview Fascinating, in-depth details on how Mozilla used their access to the Claude Mythos preview to locate and then fix hundreds of vulnerabilities in Firefox: Suddenly, the bugs are very good Just a few months ago, AI-generated security bug reports to open source projects were mostly known for being unwanted slop. Dealing with reports that",
+    "date": "2026-05-07T17:56:25+00:00",
+    "url": "https://simonwillison.net/2026/May/7/firefox-claude-mythos/#atom-everything",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "text": "Notes on the xAI/Anthropic data center deal\nThere weren't a lot of big new announcements from Anthropic at yesterday's Code w/ Claude event, but the biggest by far was the deal they've struck with SpaceX/xAI to use \"all of the capacity of their Colossus data center\". As I mentioned in my live blog of the keynote , that's the one with the particularly bad environmental record . The gas turbines installed to power the facility initially ran w",
+    "date": "2026-05-07T17:09:28+00:00",
+    "url": "https://simonwillison.net/2026/May/7/xai-anthropic/#atom-everything",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "huggingface",
+    "name": "HuggingFace Blog",
+    "text": "\"OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support\"",
+    "date": "Sat, 09 May 2026 18:09:28 GMT",
+    "url": "https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/oncoagent-official-paper",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "huggingface",
+    "name": "HuggingFace Blog",
+    "text": "EMO: Pretraining mixture of experts for emergent modularity",
+    "date": "Fri, 08 May 2026 16:03:50 GMT",
+    "url": "https://huggingface.co/blog/allenai/emo",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "technologyreview",
+    "name": "MIT Technology Review \u2014 AI",
+    "text": "Musk v. Altman week 2: OpenAI fires back, and Shivon Zilis reveals that Musk tried to poach Sam Altman\nIn the second week of the landmark trial between Elon Musk and OpenAI, Musk\u2019s motivations for bringing the suit were under scrutiny. Last week, Musk took the stand, alleging that OpenAI CEO Sam Altman and president Greg Brockman had deceived him into donating $38 million to the company. He claimed that they\u2019d promised to maintain&#8230;",
+    "date": "Fri, 08 May 2026 23:59:19 +0000",
+    "url": "https://www.technologyreview.com/2026/05/08/1137008/musk-v-altman-week-2-openai-fires-back-and-shivon-zilis-reveals-that-musk-tried-to-poach-sam-altman/",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  },
+  {
+    "handle": "natolambert",
+    "name": "Interconnects \u2014 Nathan Lambert",
+    "text": "Notes from inside China's AI labs\nLessons from my trip to talk to most of the leading AI labs in China.",
+    "date": "Thu, 07 May 2026 15:42:43 GMT",
+    "url": "https://www.interconnects.ai/p/notes-from-inside-chinas-ai-labs",
+    "likes": "\u2014",
+    "retweets": "\u2014",
+    "comments": "\u2014"
+  }
+]

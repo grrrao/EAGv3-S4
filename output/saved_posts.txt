@@ -1,0 +1,29 @@
+Latent Space (swyx & Alessio) — Sat, 09 May 2026 01:08:28 GMT
+[AINews] Anthropic growing 10x/year while everyone else is laying off >10% of their workforce
+A quiet day lets us reflect on an interesting dichotomy in the economy.
+URL: https://www.latent.space/p/ainews-anthropic-growing-10xyear
+────────────────────────────────────────────────────────────
+Latent Space (swyx & Alessio) — Fri, 08 May 2026 07:11:24 GMT
+[AINews] GPT-Realtime-2, -Translate, and -Whisper: new SOTA realtime voice APIs
+OpenAI continues deploying GPT-5 everywhere
+URL: https://www.latent.space/p/ainews-gpt-realtime-2-translate-and
+────────────────────────────────────────────────────────────
+Gary Marcus — Fri, 08 May 2026 14:58:32 GMT
+Agents and ROI
+Remember that MIT study that showed that the ROI for generative AI wasn&#8217;t really there for most businesses?
+URL: https://garymarcus.substack.com/p/agents-and-roi
+────────────────────────────────────────────────────────────
+Simon Willison — 2026-05-08T21:00:11+00:00
+Using Claude Code: The Unreasonable Effectiveness of HTML
+Using Claude Code: The Unreasonable Effectiveness of HTML Thought-provoking piece by Thariq Shihipar (on the Claude Code team at Anthropic) advocating for HTML over Markdown as an output format to request from Claude. The article is crammed with interesting examples (collected on this site ) and prompt suggestions like this one: Help me review this PR by creating an HTML artifact that describes it
+URL: https://simonwillison.net/2026/May/8/unreasonable-effectiveness-of-html/#atom-everything
+────────────────────────────────────────────────────────────
+Simon Willison — 2026-05-07T17:56:25+00:00
+Behind the Scenes Hardening Firefox with Claude Mythos Preview
+Behind the Scenes Hardening Firefox with Claude Mythos Preview Fascinating, in-depth details on how Mozilla used their access to the Claude Mythos preview to locate and then fix hundreds of vulnerabilities in Firefox: Suddenly, the bugs are very good Just a few months ago, AI-generated security bug reports to open source projects were mostly known for being unwanted slop. Dealing with reports that
+URL: https://simonwillison.net/2026/May/7/firefox-claude-mythos/#atom-everything
+────────────────────────────────────────────────────────────
+Simon Willison — 2026-05-07T17:09:28+00:00
+Notes on the xAI/Anthropic data center deal
+There weren't a lot of big new announcements from Anthropic at yesterday's Code w/ Claude event, but the biggest by far was the deal they've struck with SpaceX/xAI to use "all of the capacity of their Colossus data center". As I mentioned in my live blog of the keynote , that's the one with the particularly bad environmental record . The gas turbines installed to power the facility initially ran w
+URL: https://simonwillison.net/2026/May/7/xai-anthropic/#atom-everything

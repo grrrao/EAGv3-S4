@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Ethan Mollick",
+    "handle": "emollick",
+    "feed_url": "https://www.oneusefulthing.org/feed",
+    "description": "Wharton professor \u2014 practical AI in work and education (Substack)"
+  },
+  {
+    "name": "Latent Space (swyx & Alessio)",
+    "handle": "swyx",
+    "feed_url": "https://www.latent.space/feed",
+    "description": "AI engineer podcast and newsletter \u2014 trends and deep dives (Substack)"
+  },
+  {
+    "name": "Sebastian Raschka",
+    "handle": "rasbt",
+    "feed_url": "https://magazine.sebastianraschka.com/feed",
+    "description": "ML researcher \u2014 practical deep learning and LLM tutorials (Substack)"
+  },
+  {
+    "name": "Gary Marcus",
+    "handle": "GaryMarcus",
+    "feed_url": "https://garymarcus.substack.com/feed",
+    "description": "NYU professor \u2014 AI criticism and neurosymbolic approaches (Substack)"
+  },
+  {
+    "name": "The Batch \u2014 Andrew Ng",
+    "handle": "AndrewYNg",
+    "feed_url": "https://www.deeplearning.ai/the-batch/feed/",
+    "description": "Weekly AI news digest from deeplearning.ai"
+  },
+  {
+    "name": "Simon Willison",
+    "handle": "simonw",
+    "feed_url": "https://simonwillison.net/atom/everything/",
+    "description": "Developer and tool builder \u2014 hands-on LLM exploration and TILs"
+  },
+  {
+    "name": "Import AI \u2014 Jack Clark",
+    "handle": "jackclark",
+    "feed_url": "https://jack-clark.net/feed/",
+    "description": "Weekly AI research digest from former OpenAI policy head"
+  },
+  {
+    "name": "The Gradient",
+    "handle": "thegradient",
+    "feed_url": "https://thegradient.pub/rss/",
+    "description": "Long-form AI research commentary and interviews"
+  },
+  {
+    "name": "HuggingFace Blog",
+    "handle": "huggingface",
+    "feed_url": "https://huggingface.co/blog/feed.xml",
+    "description": "Open-source ML tools, model releases, and research from HuggingFace"
+  },
+  {
+    "name": "Google DeepMind Blog",
+    "handle": "deepmind",
+    "feed_url": "https://deepmind.google/blog/rss.xml",
+    "description": "Research updates and announcements from Google DeepMind"
+  },
+  {
+    "name": "MIT Technology Review \u2014 AI",
+    "handle": "technologyreview",
+    "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+    "description": "Mainstream AI coverage, policy, and societal impact"
+  },
+  {
+    "name": "Ben's Bites",
+    "handle": "bensbites",
+    "feed_url": "https://bensbites.beehiiv.com/feed",
+    "description": "Daily AI news digest \u2014 products, research, and industry moves"
+  },
+  {
+    "name": "Last Week in AI",
+    "handle": "lastweekinai",
+    "feed_url": "https://lastweekinai.substack.com/feed",
+    "description": "Curated weekly AI news and paper summaries (Substack)"
+  },
+  {
+    "name": "Ahead of AI \u2014 Sebastian Raschka",
+    "handle": "aheadofai",
+    "feed_url": "https://magazine.sebastianraschka.com/feed",
+    "description": "In-depth ML research paper reviews and tutorials"
+  },
+  {
+    "name": "Interconnects \u2014 Nathan Lambert",
+    "handle": "natolambert",
+    "feed_url": "https://www.interconnects.ai/feed",
+    "description": "RLHF, alignment, and LLM research commentary (Substack)"
+  }
+]
